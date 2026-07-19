@@ -3,9 +3,9 @@ function caffeine() {
   const awake = hs.power.isSleepPrevented(type)
   if (awake) {
     hs.power.allowSleep(type)
-    alert("Sleepy")
+    hs.ui.alert("Sleepy").duration(3).show()
   } else {
     hs.power.preventSleep(type)
-    alert("Staying AWAKE!")
+    hs.ui.alert("Staying AWAKE!").duration(3).show()
   }
 }

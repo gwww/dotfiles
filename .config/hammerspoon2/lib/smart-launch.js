@@ -12,7 +12,7 @@ class SmartLaunch {
     const app = hs.application.matchingBundleID(bundleID)
 
     if (!app) {
-      alert(`Launching ${name}`)
+      hs.ui.alert(`Launching ${name}`).duration(3).show()
       hs.application.launchOrFocus(bundleID)
     } else {
       if (!this.windows) {

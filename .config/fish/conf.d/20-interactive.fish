@@ -15,7 +15,7 @@ set -gx BAT_STYLE numbers,changes
 # xyzzy :)
 set -gx LSCOLORS Gxfxcxdxbxegedabagacad
 
-set -gx ELKM1_URL elk://192.168.2.12
+set -gx ELKM1_URL elk://192.168.1.12
 set -gx UPBPIM_URL serial:///dev/tty.usbserial-FTE2FZBJ
 
 ######## Aliases

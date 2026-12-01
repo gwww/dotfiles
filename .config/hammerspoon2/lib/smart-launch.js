@@ -42,4 +42,4 @@ class SmartLaunch {
   }
 }
 
-globalThis.SmartLaunch = SmartLaunch
+module.exports = SmartLaunch

@@ -1,4 +1,4 @@
-function cycleCalls(fn, args) {
+exports.cycleCalls = function(fn, args) {
   let i = 0
   return () => {
     fn(args[i])
@@ -6,7 +6,7 @@ function cycleCalls(fn, args) {
   }
 }
 
-function toGrid(rect) {
+exports.toGrid = function(rect) {
   const win = hs.window.focusedWindow()
   if (!win) return
   const screen = hs.screen.main()
@@ -23,7 +23,7 @@ function toGrid(rect) {
 
 const previousSizes = {}
 
-function toggleMaximize() {
+exports.toggleMaximize = function() {
   const win = hs.window.focusedWindow()
   if (!win) return
   const id = win.id
@@ -43,7 +43,7 @@ function toggleMaximize() {
   }
 }
 
-function moveScreen(dir) {
+exports.moveScreen = function(dir) {
   const win = hs.window.focusedWindow()
   if (!win) return
   const frame = win.frame

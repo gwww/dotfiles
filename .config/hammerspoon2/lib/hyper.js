@@ -39,4 +39,4 @@ class Hyper {
   }
 }
 
-globalThis.Hyper = Hyper
+module.exports = Hyper

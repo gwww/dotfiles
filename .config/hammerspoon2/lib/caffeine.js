@@ -1,4 +1,4 @@
-function caffeine() {
+exports.caffeine = function() {
   const type = "display"
   const awake = hs.power.isSleepPrevented(type)
   if (awake) {

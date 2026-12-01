@@ -1,8 +1,15 @@
 {
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.11.1-beta.2",
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.13.0-beta.5",
   "schemes" : [
     {
       "buttons" : {
+        "autoScroll" : {
+          "enabled" : true,
+          "mode" : "toggle",
+          "trigger" : {
+            "button" : 2
+          }
+        },
         "universalBackForward" : false
       },
       "if" : {
@@ -12,6 +19,9 @@
           "productName" : "USB Receiver",
           "vendorID" : "0x46d"
         }
+      },
+      "pointer" : {
+        "focusFollowsMouse" : false
       },
       "scrolling" : {
         "acceleration" : {

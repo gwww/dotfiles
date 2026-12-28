@@ -14,6 +14,7 @@ hyper.bind([
   { key: "d", action: () => hs.docs.show() },
   { key: "f", action: () => smartLaunch.launch("com.apple.finder", "Finder") },
   { key: "h", action: () => hs.task.shell("open ~", {}) },
+  { key: "m", action: () => smartLaunch.launch("com.apple.MobileSMS", "Messages") },
   { key: "q", action: () => smartLaunch.launch("app.zen-browser.zen", "Zen Browser") },
   // { key: "q", action: () => smartLaunch.launch("org.mozilla.firefox", "Firefox") },
   { key: "r", action: () => hs.reload() },

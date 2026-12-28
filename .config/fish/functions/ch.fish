@@ -6,7 +6,7 @@ function _releases_page
     open $argv[1]
 end
 
-function ch2 --description 'Display the changelog for the named argument'
+function ch --description 'Display the changelog for the named argument'
     if test (count $argv) -lt 1
         echo "Usage: ch <program>"
         return 1

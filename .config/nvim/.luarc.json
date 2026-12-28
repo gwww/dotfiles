@@ -7,7 +7,7 @@
     "version": "LuaJIT"
   },
   "workspace": {
-    "library": ["lua", "$VIMRUNTIME", "${3rd}/luv/library"],
+    "library": ["${env:HOMEBREW_PREFIX}/share/nvim/runtime/lua", "${env:XDG_DATA_HOME}/nvim/lazy/lazy.nvim/lua"],
     "checkThirdParty": false
   }
 }

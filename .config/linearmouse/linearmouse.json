@@ -1,5 +1,5 @@
 {
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.13.0-beta.5",
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.14.0",
   "schemes" : [
     {
       "buttons" : {
@@ -35,6 +35,44 @@
         "smoothed" : {
           "vertical" : {
             "acceleration" : 1.1,
+            "bouncing" : false,
+            "enabled" : true,
+            "inertia" : 0.74,
+            "preset" : "easeInOut",
+            "response" : 0.68,
+            "speed" : 1.02
+          }
+        },
+        "speed" : {
+          "vertical" : 0
+        }
+      }
+    },
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0x4082",
+          "serialNumber" : "B5812A18",
+          "vendorID" : "0x46d"
+        }
+      },
+      "pointer" : {
+        "acceleration" : 1.2,
+        "disableAcceleration" : false,
+        "hardwareDPI" : 1000,
+        "speed" : 0.05
+      },
+      "scrolling" : {
+        "acceleration" : {
+          "vertical" : 1
+        },
+        "distance" : {
+          "vertical" : "auto"
+        },
+        "smoothed" : {
+          "vertical" : {
+            "acceleration" : 1,
             "bouncing" : false,
             "enabled" : true,
             "inertia" : 0.74,
